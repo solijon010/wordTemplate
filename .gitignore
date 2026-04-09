@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.vite/
+_tmp_docx/
+template.zip
